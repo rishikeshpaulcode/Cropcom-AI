@@ -1,0 +1,45 @@
+crop_id,season,states
+rice,Kharif,AP|AR|CG|DH|DL|GA|GJ|HP|HR|JH|JK|KA|MH|MN|MP|MZ|NL|PB|PY|RJ|SK|TN|TR|TS|UK|UP
+rice,Rabi,AP|DH|GA|KA|ML|MZ|NL|PY|TS
+rice,Zaid,AS|BR|GJ|KA|KL|MH|MP|OD|PY|TN|TR|UK|UP|WB
+wheat,Rabi,AP|AR|AS|BR|CG|CH|DL|GJ|HP|HR|JH|JK|KA|MH|ML|MN|MP|NL|PB|RJ|SK|TR|TS|UK|UP|WB
+wheat,Zaid,OD
+Mung Bean,Kharif,AP|AR|BR|CG|GJ|HP|HR|JH|JK|KA|MH|MN|MP|NL|PB|RJ|TN|TR|TS|UP|WB
+Mung Bean,Rabi,AN|AP|AS|CG|KA|PB|TN|TR|TS|WB
+Mung Bean,Zaid,BR|GJ|KA|MH|MP|OD|PY|UP|WB
+millet,Kharif,AP|BR|DH|DL|GJ|HP|HR|JH|JK|KA|MH|MP|NL|PB|RJ|TN|TS|UP|WB
+millet,Rabi,AP|JK|TN|TS
+millet,Zaid,GJ|KA
+maize,Kharif,AP|AR|AS|CG|GJ|HP|HR|JH|JK|KA|MH|ML|MN|MP|MZ|NL|PB|RJ|SK|TN|TR|TS|UK|UP
+maize,Rabi,AP|BR|GJ|JH|KA|MH|MN|MZ|NL|TN|TR|TS|UP|WB
+maize,Zaid,BR|GJ|KA|MH|MP|OD|UP|WB
+Lentil,Kharif,TN
+Lentil,Rabi,AR|AS|BR|CG|HP|HR|JH|ML|MN|MP|NL|PB|RJ|TR|UK|UP|WB
+Jute,Kharif,AS|BR|CG|ML|MP|NL|TR|WB
+Cotton,Kharif,AP|AS|GJ|HR|KA|MH|ML|MP|NL|PB|PY|RJ|TN|TR|TS|UP|WB
+Cotton,Rabi,AP|KA|TN
+Cotton,Zaid,KA
+Ground Nut,Kharif,AP|AR|BR|CG|GA|GJ|HR|JH|KA|MH|MN|MP|NL|PB|RJ|TN|TR|TS|UK|UP
+Ground Nut,Rabi,AP|GA|KA|PY|TN|TR|TS|WB
+Ground Nut,Zaid,GJ|KA|MH|MP|OD|WB
+Sugarcane,Kharif,AP|JK|NL|PY|TS|UP
+Tobacco,Kharif,AP|GJ|MZ|TS
+Tobacco,Rabi,AP|GJ|ML|TS|UP
+Tobacco,Zaid,UP
+Kidney Beans,Kharif,NL
+Kidney Beans,Rabi,NL
+Moth Beans,Kharif,GJ|HR|JK|RJ
+Black gram,Kharif,AP|AR|BR|CG|DH|GJ|HP|HR|JH|JK|KA|MH|MN|MP|NL|PB|RJ|SK|TN|TR|TS|UK|UP|WB
+Black gram,Rabi,AN|AP|AR|AS|CG|KA|NL|PY|TN|TR|TS|WB
+Black gram,Zaid,GJ|KA|MP|OD|PY|UP
+Pigeon Peas,Kharif,AP|AR|AS|BR|CG|DH|GJ|HR|JH|KA|MH|ML|MN|MP|MZ|NL|PB|RJ|TN|TR|TS|UK|UP
+Pigeon Peas,Rabi,AP|JH|TS|WB
+Chickpea,Rabi,AP|AS|BR|CG|GJ|HP|HR|JH|KA|MH|ML|MN|MP|NL|PB|RJ|TN|TR|TS|UK|UP|WB
+banana,Kharif,ML|PY|TS
+banana,Zaid,UP
+grapes,Kharif,AP
+mango,Kharif,AP|PY
+orange,Kharif,AS
+papaya,Kharif,AP|AS
+papaya,Rabi,AP
+pomegranate,Kharif,AP

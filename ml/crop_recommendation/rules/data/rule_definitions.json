@@ -1,0 +1,44 @@
+{
+  "rules": {
+    "season": {
+      "type": "category",
+      "correctable": false,
+      "outsideTolerable": "exclude"
+    },
+    "soil_ph": {
+      "type": "range",
+      "unit": "pH",
+      "correctable": false,
+      "outsideTolerable": "exclude"
+    },
+    "temperature_c": {
+      "type": "range",
+      "unit": "°C",
+      "correctable": false,
+      "outsideTolerable": "exclude"
+    },
+    "water": {
+      "type": "flag",
+      "correctable": false,
+      "outsideTolerable": "exclude"
+    },
+    "nitrogen": {
+      "type": "range",
+      "unit": "kg/ha",
+      "correctable": true,
+      "outsideTolerable": "warn"
+    },
+    "phosphorus": {
+      "type": "range",
+      "unit": "kg/ha",
+      "correctable": true,
+      "outsideTolerable": "warn"
+    },
+    "potassium": {
+      "type": "range",
+      "unit": "kg/ha",
+      "correctable": true,
+      "outsideTolerable": "warn"
+    }
+  }
+}
