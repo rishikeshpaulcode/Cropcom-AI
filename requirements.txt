@@ -1,7 +1,10 @@
 python-dotenv
+pydantic
 
 numpy
 pandas
+
+pytest
 
 llama-cpp-python
 sarvamai
