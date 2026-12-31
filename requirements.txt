@@ -5,9 +5,12 @@ numpy
 pandas
 
 pytest
+scikit-learn==1.6.1
+streamlit
 
 llama-cpp-python
 sarvamai
 langchain
 langchain-core
 langchain-google-genai
+xgboost
